@@ -1,12 +1,12 @@
 # cv-thermal-vision-sim
 
-False-color thermal palette mapper with hotspot reticle and scale bar.
+Thermal palette mapper with heat-gun/cryo spray brush and spot thermometer.
 
 Live deployment: https://tanayprobo.github.io/cv-thermal-vision-sim/
 
-## Web (Full-Window)
+## Web (Full-Window Interactive)
 
-Open the deployment URL above in a modern browser. Runs client-side with zero external dependencies using live camera (`Camera` / `Flip` / `Mirror`), image/video upload (or drag-and-drop), or a built-in domain-matched physics simulation (`Sim`).
+Open the deployment URL above in a modern browser. Runs client-side with zero external dependencies using live camera (`Camera` / `Flip` / `Mirror`), image/video upload (or drag-and-drop), or a built-in domain-matched physics simulation (`Sim`). Interact directly with webcam motion, mouse/touch clicks, drags, scroll wheel, and synthesized WebAudio.
 
 - `H`: Toggle HUD visibility
 - `Space`: Hold to compare raw input
